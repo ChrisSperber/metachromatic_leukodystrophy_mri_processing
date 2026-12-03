@@ -32,7 +32,7 @@ DATA_MASTER_DIR = ORIGINAL_PROJECT_ROOT_DIR / "mld_data_master_2026"
 NODDI_INPUT_DIR = DATA_MASTER_DIR / "derivatives" / "noddi_temp"
 INVENTORY_FILE = DATA_MASTER_DIR / "imaging_file_manifest.csv"
 
-OUTPUT_ROOT = Path.home() / "projects" / "temp_noddi_test"
+OUTPUT_ROOT = Path.home() / "projects" / "noddi_revised"
 WORK_DIR = OUTPUT_ROOT / "work"
 
 TEST_MODE = False
